@@ -66,6 +66,7 @@ Most are sold per company, not per person. Laws on candidate data, automated scr
 ## Learning
 
 - [re:Work](https://rework.withgoogle.com) - Google's free guides to structured interviewing and hiring.
+- [Structured Interview Rubrics & Question Bank](https://github.com/infyva-ai/interview-rubrics) - Free, MIT-licensed interview questions and 1 to 5 scoring rubrics for 35 roles.
 - [SHRM](https://www.shrm.org) - The American human resources body's guidance.
 - [Ask a Manager](https://www.askamanager.org) - How candidates see the process.
 - [r/recruiting](https://www.reddit.com/r/recruiting/) - Recruiters compare notes.
