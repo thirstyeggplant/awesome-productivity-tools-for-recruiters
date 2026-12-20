@@ -45,6 +45,7 @@ Most are sold per company, not per person. Laws on candidate data, automated scr
 - [GoodTime](https://goodtime.io) - Schedules panel interviews automatically.
 - [Metaview](https://www.metaview.ai) - Writes interview notes from the recording.
 - [BrightHire](https://brighthire.com) - Records and summarises interviews.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Pay data
 
